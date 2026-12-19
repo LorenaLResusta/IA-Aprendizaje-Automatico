@@ -1,0 +1,24 @@
+# Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE)
+# Módulo 5144 · Inteligencia artificial y aprendizaje automático · 5 ECTS · 45 horas
+# Texto literal del Real Decreto 183/2026, de 11 de marzo (BOE-A-2026-5869), y Real Decreto 184/2026, de 11 de marzo (BOE-A-2026-5870) (BOE-A-2026-5869 y BOE-A-2026-5870).
+# https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5869
+RA1:
+  titulo: "Caracteriza sistemas de Inteligencia Artificial relacionándolos con las aplicaciones más comunes."
+  ce:
+    a: "Se han identificado los principios fundamentales de los sistemas inteligentes, recopilando información sobre campos donde se aplica la Inteligencia Artificial."
+    b: "Se han clasificado modelos de Inteligencia Artificial, caracterizando modelos de automatización de tareas, de razonamiento impreciso y de sistemas basados en reglas, identificando las técnicas básicas que se van a utilizar."
+    c: "Se ha caracterizado el procesamiento de lenguaje natural relacionándolo con sus aplicaciones, determinando su potencial e identificando sus limitaciones."
+RA2:
+  titulo: "Determina la aplicación de principios legales y éticos al desarrollo de la Inteligencia Artificial, integrándolos como parte del proceso."
+  ce:
+    a: "Se han argumentado los posibles riesgos legales y éticos de la aplicación de Inteligencia Artificial, reconociendo la necesidad de respetar la privacidad y confidencialidad de los datos."
+    b: "Se han identificado los posibles sesgos de género, sociales, políticos y éticos, en el desarrollo y aplicaciones de Inteligencia Artificial y Big Data, valorando su importancia."
+    c: "Se han valorado situaciones que plantean dilemas éticos en su resolución, cara a la toma de decisiones, proponiendo soluciones."
+RA3:
+  titulo: "Caracteriza la Inteligencia Artificial fuerte y débil, determinando usos y posibilidades."
+  ce:
+    a: "Se han determinado las especificidades de Inteligencia Artificial fuerte y débil, valorando sus características y posibilidad de aplicación con las tecnologías actuales."
+    b: "Se ha reconocido la tecnología del aprendizaje automático (Machine Learning), situándola en el contexto de la Inteligencia Artificial y contraponiéndola al aprendizaje profundo o deep learning."
+    c: "Se han enumerado ámbitos de aplicación de la Inteligencia Artificial fuerte y débil diferenciándolos e identificando los problemas a los que puede hacer frente cada una, sus ventajas e inconvenientes."
+    d: "Reconoce técnicas y herramientas de sistemas de aprendizaje automático (Machine Learning), valorando su aplicabilidad para la resolución de problemas."
+    e: "Se ha clasificado los tipos y usos de sistemas de aprendizaje automático, diferenciándolos y explicando la aplicación de cada uno y las fases en su desarrollo, enumerando y explicando los algoritmos que hay que aplicar: – Aprendizaje supervisado versus no supervisado. – Aprendizaje semi-supervisado. – Aprendizaje por refuerzo."

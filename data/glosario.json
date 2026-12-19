@@ -1,0 +1,217 @@
+{
+ "agente": {
+  "t": "Agente inteligente",
+  "d": "Sistema que percibe su entorno mediante sensores y actúa sobre él mediante actuadores para conseguir un objetivo. Un termostato es un agente muy simple; un coche autónomo, uno muy complejo.",
+  "s": "1.1"
+ },
+ "turing": {
+  "t": "Test de Turing",
+  "d": "Prueba propuesta por Alan Turing en 1950: si una persona que conversa por escrito con una máquina y con otra persona no sabe distinguir cuál es cuál, la máquina pasa la prueba.",
+  "s": "1.1"
+ },
+ "heuristica": {
+  "t": "Heurística",
+  "d": "Regla práctica que orienta una búsqueda hacia la solución sin garantizar que sea la mejor. En A*, la distancia en línea recta hasta el destino es una heurística.",
+  "s": "1.4"
+ },
+ "busqueda": {
+  "t": "Búsqueda en un espacio de estados",
+  "d": "Forma de resolver problemas representando cada situación posible como un estado y buscando una secuencia de acciones que lleve del estado inicial a un estado objetivo.",
+  "s": "1.4"
+ },
+ "sistema_experto": {
+  "t": "Sistema experto",
+  "d": "Programa que reproduce el razonamiento de una persona experta en un campo concreto mediante una base de conocimiento (hechos y reglas) y un motor de inferencia.",
+  "s": "1.5"
+ },
+ "motor_inferencia": {
+  "t": "Motor de inferencia",
+  "d": "Parte de un sistema basado en reglas que decide qué reglas aplicar sobre los hechos conocidos para deducir hechos nuevos, hacia delante (desde los datos) o hacia atrás (desde la hipótesis).",
+  "s": "1.5"
+ },
+ "difusa": {
+  "t": "Lógica difusa",
+  "d": "Lógica en la que una afirmación puede ser verdadera en un grado entre 0 y 1, en lugar de solo verdadera o falsa. Permite razonar con conceptos imprecisos como «bastante lleno» o «hace calor».",
+  "s": "1.6"
+ },
+ "pertenencia": {
+  "t": "Función de pertenencia",
+  "d": "En lógica difusa, función que indica en qué grado (de 0 a 1) un valor pertenece a un conjunto. Una estación al 70 % pertenece en grado 0,6 al conjunto «llena».",
+  "s": "1.6"
+ },
+ "bayes": {
+  "t": "Teorema de Bayes",
+  "d": "Fórmula que actualiza la probabilidad de una hipótesis cuando aparece una nueva evidencia: P(H|E) = P(E|H)·P(H) / P(E). Es la base del razonamiento probabilístico.",
+  "s": "1.6"
+ },
+ "rpa": {
+  "t": "RPA (automatización robótica de procesos)",
+  "d": "Programas que imitan lo que hace una persona delante de una pantalla (copiar datos, rellenar formularios) para automatizar tareas repetitivas sin cambiar las aplicaciones.",
+  "s": "1.7"
+ },
+ "pln": {
+  "t": "Procesamiento del lenguaje natural (PLN)",
+  "d": "Rama de la IA que permite a las máquinas analizar, entender y generar lenguaje humano, escrito o hablado. En inglés, NLP.",
+  "s": "2.1"
+ },
+ "token": {
+  "t": "Token",
+  "d": "Cada uno de los trozos en que se divide un texto para procesarlo: palabras, signos de puntuación o fragmentos de palabra. Los modelos de lenguaje cuentan y cobran por tokens.",
+  "s": "2.3"
+ },
+ "lema": {
+  "t": "Lema",
+  "d": "Forma canónica de una palabra, la que aparece en el diccionario: «frenaban», «frenó» y «frenos» tienen los lemas «frenar» y «freno».",
+  "s": "2.3"
+ },
+ "ner": {
+  "t": "Reconocimiento de entidades (NER)",
+  "d": "Tarea de PLN que localiza en un texto nombres de personas, lugares, organizaciones, fechas o cantidades y los etiqueta con su tipo.",
+  "s": "2.3"
+ },
+ "tfidf": {
+  "t": "TF-IDF",
+  "d": "Peso de una palabra en un documento que crece con su frecuencia en ese documento (TF) y baja si aparece en muchos documentos (IDF). Destaca las palabras que caracterizan cada texto.",
+  "s": "2.4"
+ },
+ "embedding": {
+  "t": "Embedding (vector semántico)",
+  "d": "Representación de una palabra, frase o documento como un vector de números en el que los significados parecidos quedan cerca. «Rueda» y «neumático» tienen vectores próximos.",
+  "s": "2.5"
+ },
+ "llm": {
+  "t": "Gran modelo de lenguaje (LLM)",
+  "d": "Red neuronal entrenada con enormes cantidades de texto para predecir el siguiente token. Puede redactar, resumir o traducir, pero no comprueba que lo que dice sea cierto.",
+  "s": "2.6"
+ },
+ "alucinacion": {
+  "t": "Alucinación",
+  "d": "Respuesta de un modelo generativo que suena convincente pero es falsa o inventada: una cita que no existe, un artículo de ley con otro número, un dato sin fuente.",
+  "s": "2.7"
+ },
+ "rgpd": {
+  "t": "RGPD",
+  "d": "Reglamento General de Protección de Datos (Reglamento (UE) 2016/679). Regula cómo se recogen y tratan los datos personales en la Unión Europea y qué derechos tienen las personas.",
+  "s": "3.1"
+ },
+ "seudonimizacion": {
+  "t": "Seudonimización",
+  "d": "Tratamiento que sustituye los datos que identifican a una persona por un código, de modo que solo con información adicional guardada aparte se puede volver a identificar. Sigue siendo dato personal.",
+  "s": "3.2"
+ },
+ "anonimizacion": {
+  "t": "Anonimización",
+  "d": "Tratamiento irreversible tras el cual ya no es posible identificar a la persona por ningún medio razonable. Los datos anonimizados dejan de ser datos personales.",
+  "s": "3.2"
+ },
+ "aiact": {
+  "t": "Reglamento europeo de IA",
+  "d": "Reglamento (UE) 2024/1689, la primera ley general de inteligencia artificial. Clasifica los sistemas por niveles de riesgo y fija obligaciones para quien los desarrolla y quien los usa.",
+  "s": "1.1"
+ },
+ "sesgo": {
+  "t": "Sesgo",
+  "d": "Error sistemático que hace que un sistema trate de forma distinta, y normalmente injusta, a un grupo de personas. Puede venir de los datos, del diseño del modelo o de cómo se usa.",
+  "s": "3.4"
+ },
+ "proxy": {
+  "t": "Variable proxy",
+  "d": "Variable que no es sensible en sí misma pero que está muy relacionada con una que sí lo es. El código postal puede ser un proxy del origen o del nivel económico.",
+  "s": "3.4"
+ },
+ "paridad": {
+  "t": "Paridad demográfica",
+  "d": "Métrica de equidad que compara la proporción de decisiones favorables entre grupos. Si un sistema aprueba al 60 % de un grupo y al 30 % de otro, no hay paridad.",
+  "s": "3.5"
+ },
+ "explicabilidad": {
+  "t": "Explicabilidad",
+  "d": "Capacidad de un sistema de IA de dar razones comprensibles de sus decisiones. El Reglamento de IA la exige en distinto grado según el riesgo.",
+  "s": "3.5"
+ },
+ "ia_debil": {
+  "t": "IA débil (estrecha)",
+  "d": "Inteligencia artificial diseñada para una tarea concreta, como reconocer caras o jugar al ajedrez. Toda la IA que existe hoy es débil, por impresionante que parezca.",
+  "s": "4.1"
+ },
+ "ia_fuerte": {
+  "t": "IA fuerte (general)",
+  "d": "Hipotética IA con capacidades intelectuales generales comparables o superiores a las humanas, capaz de aprender cualquier tarea y, para algunos autores, de tener comprensión real. Hoy no existe.",
+  "s": "4.1"
+ },
+ "habitacion_china": {
+  "t": "Habitación china",
+  "d": "Experimento mental de John Searle (1980): alguien que sigue un manual para responder en chino sin saber chino parece entenderlo desde fuera. Sirve para argumentar que manipular símbolos no es comprender.",
+  "s": "4.2"
+ },
+ "ml": {
+  "t": "Aprendizaje automático",
+  "d": "Rama de la IA en la que el sistema aprende patrones a partir de ejemplos en lugar de seguir reglas escritas a mano. En inglés, machine learning (ML).",
+  "s": "1.8"
+ },
+ "dl": {
+  "t": "Aprendizaje profundo",
+  "d": "Parte del aprendizaje automático que usa redes neuronales de muchas capas, capaces de aprender por sí mismas las características de los datos. En inglés, deep learning.",
+  "s": "4.5"
+ },
+ "red_neuronal": {
+  "t": "Red neuronal artificial",
+  "d": "Modelo formado por capas de unidades sencillas (neuronas) conectadas con pesos que se ajustan durante el entrenamiento. Con suficientes capas aprende relaciones muy complejas.",
+  "s": "4.5"
+ },
+ "caracteristica": {
+  "t": "Característica (feature)",
+  "d": "Cada una de las variables de entrada con las que trabaja un modelo: temperatura, hora, día de la semana… En el aprendizaje clásico se eligen y preparan a mano.",
+  "s": "4.4"
+ },
+ "supervisado": {
+  "t": "Aprendizaje supervisado",
+  "d": "Aprendizaje a partir de ejemplos etiquetados con la respuesta correcta. El modelo aprende a predecir la etiqueta de ejemplos nuevos. Incluye la regresión y la clasificación.",
+  "s": "5.1"
+ },
+ "no_supervisado": {
+  "t": "Aprendizaje no supervisado",
+  "d": "Aprendizaje a partir de datos sin etiquetas, buscando estructura por sí mismo: grupos parecidos, dimensiones principales o datos anómalos.",
+  "s": "5.1"
+ },
+ "semisupervisado": {
+  "t": "Aprendizaje semisupervisado",
+  "d": "Aprendizaje que combina pocos ejemplos etiquetados con muchos sin etiquetar, aprovechando la estructura de estos últimos para mejorar el modelo.",
+  "s": "5.1"
+ },
+ "refuerzo": {
+  "t": "Aprendizaje por refuerzo",
+  "d": "Aprendizaje en el que un agente prueba acciones en un entorno y recibe recompensas o castigos, y aprende qué hacer en cada situación para maximizar la recompensa acumulada.",
+  "s": "5.1"
+ },
+ "regresion": {
+  "t": "Regresión",
+  "d": "Problema supervisado en el que se predice un número: cuántos viajes habrá, cuántos minutos durará un trayecto.",
+  "s": "5.3"
+ },
+ "clasificacion": {
+  "t": "Clasificación",
+  "d": "Problema supervisado en el que se predice una categoría: si la estación se vaciará o no, de qué tipo es una avería.",
+  "s": "5.3"
+ },
+ "clustering": {
+  "t": "Agrupamiento (clustering)",
+  "d": "Técnica no supervisada que reparte los datos en grupos de elementos parecidos entre sí y distintos de los de otros grupos. K-means es el algoritmo más conocido.",
+  "s": "5.4"
+ },
+ "sobreajuste": {
+  "t": "Sobreajuste",
+  "d": "Situación en la que un modelo aprende de memoria los datos de entrenamiento, incluido su ruido, y falla con datos nuevos. Se detecta comparando el error en entrenamiento y en test.",
+  "s": "5.3"
+ },
+ "qlearning": {
+  "t": "Q-learning",
+  "d": "Algoritmo de aprendizaje por refuerzo que aprende una tabla Q con el valor esperado de cada acción en cada estado, actualizándola con cada recompensa recibida.",
+  "s": "5.6"
+ },
+ "test": {
+  "t": "Conjunto de test",
+  "d": "Parte de los datos que se aparta al principio y solo se usa al final para estimar cómo funcionará el modelo con datos que nunca ha visto.",
+  "s": "4.4"
+ }
+}

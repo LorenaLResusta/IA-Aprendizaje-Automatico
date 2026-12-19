@@ -1,0 +1,84 @@
+{
+ "paginas": {
+  "ud01-sistemas-inteligentes/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La IA tiene fecha de nacimiento",
+    "texto": "El término «inteligencia artificial» aparece por primera vez en la propuesta de un taller de verano en el Dartmouth College escrita en 1955 por John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon. Pedían dos meses y diez personas para avanzar en que las máquinas usaran el lenguaje y mejoraran por sí mismas.",
+    "fuente": "Wikipedia · Conferencia de Dartmouth",
+    "url": "https://es.wikipedia.org/wiki/Conferencia_de_Dartmouth"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "MYCIN acertaba más que muchos médicos",
+    "texto": "MYCIN, un sistema experto de la Universidad de Stanford de los años 70 con unas 600 reglas, recomendaba antibióticos para infecciones de la sangre. En una evaluación a ciegas sus propuestas se valoraron igual o mejor que las de especialistas, pero nunca se usó en hospitales: nadie sabía quién respondería si se equivocaba.",
+    "fuente": "Wikipedia · Mycin",
+    "url": "https://es.wikipedia.org/wiki/Mycin"
+   }
+  ],
+  "ud02-lenguaje-natural/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "ELIZA engañó a su propia creadora… o casi",
+    "texto": "En 1966 Joseph Weizenbaum programó ELIZA, que imitaba a una psicoterapeuta devolviendo las frases del usuario en forma de pregunta. Su secretaria le pidió salir de la sala para «hablar en privado» con el programa. Weizenbaum pasó el resto de su vida advirtiendo de lo fácil que es atribuir comprensión a una máquina.",
+    "fuente": "Wikipedia · ELIZA",
+    "url": "https://es.wikipedia.org/wiki/ELIZA"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un abogado citó sentencias que no existían",
+    "texto": "En 2023 un juez federal de Nueva York sancionó a dos abogados que presentaron un escrito con seis sentencias inventadas por ChatGPT, con nombres, números y citas que sonaban perfectamente reales. Ninguno las había comprobado.",
+    "fuente": "The New York Times · Avianca case",
+    "url": "https://www.nytimes.com/2023/06/22/nyregion/lawyers-chatgpt-schwartz-loduca.html"
+   }
+  ],
+  "ud03-etica-y-ley/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La IA ya tiene su propia agencia de supervisión en España",
+    "texto": "España creó en 2023 la Agencia Española de Supervisión de la Inteligencia Artificial (AESIA), con sede en A Coruña, la primera de su tipo en la Unión Europea. Es la autoridad que vigila que se cumpla el Reglamento europeo de IA en España.",
+    "fuente": "AESIA · Qué es la AESIA",
+    "url": "https://aesia.digital.gob.es/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El algoritmo que penalizaba la palabra «women's»",
+    "texto": "Amazon abandonó en 2018 una herramienta experimental que puntuaba currículos: entrenada con diez años de contrataciones, mayoritariamente de hombres, había aprendido a restar puntos a los currículos que contenían la palabra «women's», como en «capitana del club de ajedrez femenino».",
+    "fuente": "Reuters · Amazon scraps secret AI recruiting tool",
+    "url": "https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G"
+   }
+  ],
+  "ud04-ia-debil-y-fuerte/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Deep Blue no sabía jugar a las damas",
+    "texto": "En 1997 el ordenador Deep Blue de IBM ganó una partida a seis al campeón mundial de ajedrez Gari Kaspárov. Era una IA débil en estado puro: evaluaba unos 200 millones de posiciones por segundo, pero no habría sabido mover una ficha de damas ni explicar por qué una jugada era bella.",
+    "fuente": "Wikipedia · Deep Blue",
+    "url": "https://es.wikipedia.org/wiki/Deep_Blue_(computadora)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "AlphaFold resolvió un problema de 50 años",
+    "texto": "AlphaFold, de DeepMind, predice la forma tridimensional de las proteínas a partir de su secuencia, un problema abierto desde los años 70. Sus creadores recibieron el Premio Nobel de Química de 2024. Sigue siendo IA débil: hace una sola cosa, extraordinariamente bien.",
+    "fuente": "NobelPrize.org · Nobel de Química 2024",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+   }
+  ],
+  "ud05-tipos-de-aprendizaje/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "AlphaGo Zero aprendió solo, desde cero",
+    "texto": "En 2017 AlphaGo Zero aprendió a jugar al go únicamente jugando contra sí mismo, sin ver ni una partida humana: aprendizaje por refuerzo puro. En tres días superó a la versión que había ganado a Lee Sedol, entrenada con millones de jugadas de profesionales.",
+    "fuente": "DeepMind · AlphaGo Zero: Starting from scratch",
+    "url": "https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El premio de un millón de dólares que nunca se usó",
+    "texto": "Netflix pagó en 2009 un millón de dólares al equipo que mejoró un 10 % su recomendador de películas. Nunca lo puso en producción completo: la mejora no compensaba la complejidad de mantener cientos de modelos combinados. Un modelo más preciso no siempre es un modelo mejor.",
+    "fuente": "Wired · Why Netflix never implemented the algorithm",
+    "url": "https://www.wired.com/2012/04/netflix-prize-costs/"
+   }
+  ]
+ }
+}

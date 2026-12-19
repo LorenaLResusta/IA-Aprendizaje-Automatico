@@ -1,0 +1,530 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "Qué es un sistema inteligente",
+   "a": "1-qué-es-un-sistema-inteligente",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Una historia en siete etapas",
+   "a": "2-una-historia-en-siete-etapas",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Dónde se aplica la inteligencia artificial",
+   "a": "3-dónde-se-aplica-la-inteligencia-artificial",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Resolver problemas buscando",
+   "a": "4-resolver-problemas-buscando",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Sistemas basados en reglas",
+   "a": "5-sistemas-basados-en-reglas",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Razonar con imprecisión e incertidumbre",
+   "a": "6-razonar-con-imprecisión-e-incertidumbre",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "Automatización de tareas",
+   "a": "7-automatización-de-tareas",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "7"
+  },
+  "1.8": {
+   "t": "De escribir reglas a aprender de los datos",
+   "a": "8-de-escribir-reglas-a-aprender-de-los-datos",
+   "p": "ud01-sistemas-inteligentes/ud01-teoria",
+   "n": "8"
+  },
+  "2.1": {
+   "t": "Por qué el lenguaje es difícil",
+   "a": "1-por-qué-el-lenguaje-es-difícil",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Tareas y aplicaciones",
+   "a": "2-tareas-y-aplicaciones",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Preprocesar el texto",
+   "a": "3-preprocesar-el-texto",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Convertir texto en números",
+   "a": "4-convertir-texto-en-números",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Embeddings: números con significado",
+   "a": "5-embeddings-números-con-significado",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Modelos de lenguaje",
+   "a": "6-modelos-de-lenguaje",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Potencial y limitaciones",
+   "a": "7-potencial-y-limitaciones",
+   "p": "ud02-lenguaje-natural/ud02-teoria",
+   "n": "7"
+  },
+  "3.1": {
+   "t": "Los riesgos de la IA",
+   "a": "1-los-riesgos-de-la-ia",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Privacidad y protección de datos",
+   "a": "2-privacidad-y-protección-de-datos",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "El Reglamento europeo de inteligencia artificial",
+   "a": "3-el-reglamento-europeo-de-inteligencia-artificial",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Sesgos: de dónde vienen",
+   "a": "4-sesgos-de-dónde-vienen",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "Medir la equidad",
+   "a": "5-medir-la-equidad",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Dilemas éticos y cómo decidir",
+   "a": "6-dilemas-éticos-y-cómo-decidir",
+   "p": "ud03-etica-y-ley/ud03-teoria",
+   "n": "6"
+  },
+  "4.1": {
+   "t": "IA débil e IA fuerte",
+   "a": "1-ia-débil-e-ia-fuerte",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "¿Puede pensar una máquina?",
+   "a": "2-puede-pensar-una-máquina",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Qué puede hacer hoy la IA",
+   "a": "3-qué-puede-hacer-hoy-la-ia",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "El aprendizaje automático dentro de la IA",
+   "a": "4-el-aprendizaje-automático-dentro-de-la-ia",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Aprendizaje automático clásico y aprendizaje profundo",
+   "a": "5-aprendizaje-automático-clásico-y-aprendizaje-profundo",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Ámbitos de aplicación, ventajas e inconvenientes",
+   "a": "6-ámbitos-de-aplicación-ventajas-e-inconvenientes",
+   "p": "ud04-ia-debil-y-fuerte/ud04-teoria",
+   "n": "6"
+  },
+  "5.1": {
+   "t": "Las fases de un proyecto",
+   "a": "1-las-fases-de-un-proyecto",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "Técnicas y herramientas",
+   "a": "2-técnicas-y-herramientas",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "Aprendizaje supervisado",
+   "a": "3-aprendizaje-supervisado",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "Aprendizaje no supervisado",
+   "a": "4-aprendizaje-no-supervisado",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "Aprendizaje semisupervisado",
+   "a": "5-aprendizaje-semisupervisado",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Aprendizaje por refuerzo",
+   "a": "6-aprendizaje-por-refuerzo",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "6"
+  },
+  "5.7": {
+   "t": "Elegir el tipo de aprendizaje",
+   "a": "7-elegir-el-tipo-de-aprendizaje",
+   "p": "ud05-tipos-de-aprendizaje/ud05-teoria",
+   "n": "7"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Mapa de aplicaciones de la IA",
+   "a": "práctica-11--mapa-de-aplicaciones-de-la-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.2": {
+   "t": "La ruta del camión de reequilibrado",
+   "a": "práctica-12--la-ruta-del-camión-de-reequilibrado",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Sistema experto de diagnóstico de averías",
+   "a": "práctica-13--sistema-experto-de-diagnóstico-de-averías",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Controlador difuso de reequilibrado",
+   "a": "práctica-14--controlador-difuso-de-reequilibrado",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "1.P": {
+   "t": "Ficha de oportunidades de IA",
+   "a": "tarea-del-proyecto--ficha-de-oportunidades-de-ia",
+   "p": "ud01-sistemas-inteligentes/ud01-practicas"
+  },
+  "2.1": {
+   "t": "Los avisos bajo la lupa de spaCy",
+   "a": "práctica-21--los-avisos-bajo-la-lupa-de-spacy",
+   "p": "ud02-lenguaje-natural/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Reglas contra TF-IDF",
+   "a": "práctica-22--reglas-contra-tf-idf",
+   "p": "ud02-lenguaje-natural/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Poner a prueba un modelo de lenguaje",
+   "a": "práctica-23--poner-a-prueba-un-modelo-de-lenguaje",
+   "p": "ud02-lenguaje-natural/ud02-practicas"
+  },
+  "2.P": {
+   "t": "Primer análisis de los avisos",
+   "a": "tarea-del-proyecto--primer-análisis-de-los-avisos",
+   "p": "ud02-lenguaje-natural/ud02-practicas"
+  },
+  "3.1": {
+   "t": "¿Qué dice el Reglamento de este sistema?",
+   "a": "práctica-31--qué-dice-el-reglamento-de-este-sistema",
+   "p": "ud03-etica-y-ley/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Datos personales en un proyecto de IA",
+   "a": "práctica-32--datos-personales-en-un-proyecto-de-ia",
+   "p": "ud03-etica-y-ley/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Auditoría de sesgo de un modelo de descuentos",
+   "a": "práctica-33--auditoría-de-sesgo-de-un-modelo-de-descuentos",
+   "p": "ud03-etica-y-ley/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Dilemas en BiciTuria",
+   "a": "práctica-34--dilemas-en-bicituria",
+   "p": "ud03-etica-y-ley/ud03-practicas"
+  },
+  "3.P": {
+   "t": "Evaluación ética y legal",
+   "a": "tarea-del-proyecto--evaluación-ética-y-legal",
+   "p": "ud03-etica-y-ley/ud03-practicas"
+  },
+  "4.1": {
+   "t": "¿IA débil o IA fuerte?",
+   "a": "práctica-41--ia-débil-o-ia-fuerte",
+   "p": "ud04-ia-debil-y-fuerte/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Un test de Turing en el aula",
+   "a": "práctica-42--un-test-de-turing-en-el-aula",
+   "p": "ud04-ia-debil-y-fuerte/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Clásico contra red neuronal",
+   "a": "práctica-43--clásico-contra-red-neuronal",
+   "p": "ud04-ia-debil-y-fuerte/ud04-practicas"
+  },
+  "4.P": {
+   "t": "Elegir el enfoque",
+   "a": "tarea-del-proyecto--elegir-el-enfoque",
+   "p": "ud04-ia-debil-y-fuerte/ud04-practicas"
+  },
+  "5.1": {
+   "t": "¿Se quedará vacía la estación?",
+   "a": "práctica-51--se-quedará-vacía-la-estación",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Perfiles de estaciones con k-means",
+   "a": "práctica-52--perfiles-de-estaciones-con-k-means",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Con pocas etiquetas: autoentrenamiento",
+   "a": "práctica-53--con-pocas-etiquetas-autoentrenamiento",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Q-learning: del lago helado al camión",
+   "a": "práctica-54--q-learning-del-lago-helado-al-camión",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  },
+  "5.5": {
+   "t": "Elegir la técnica",
+   "a": "práctica-55--elegir-la-técnica",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  },
+  "5.P": {
+   "t": "Un algoritmo para cada pregunta",
+   "a": "tarea-del-proyecto--un-algoritmo-para-cada-pregunta",
+   "p": "ud05-tipos-de-aprendizaje/ud05-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1",
+   "1.3"
+  ],
+  "1.2": [
+   "1.4"
+  ],
+  "1.3": [
+   "1.5"
+  ],
+  "1.4": [
+   "1.6"
+  ],
+  "1.P": [
+   "1.7",
+   "1.8"
+  ],
+  "2.1": [
+   "2.1",
+   "2.3"
+  ],
+  "2.2": [
+   "2.4",
+   "2.7"
+  ],
+  "2.3": [
+   "2.5",
+   "2.6",
+   "2.7"
+  ],
+  "2.P": [
+   "2.2",
+   "2.4"
+  ],
+  "3.1": [
+   "3.3"
+  ],
+  "3.2": [
+   "3.1",
+   "3.2"
+  ],
+  "3.3": [
+   "3.4",
+   "3.5"
+  ],
+  "3.4": [
+   "3.6"
+  ],
+  "3.P": [
+   "3.2",
+   "3.3",
+   "3.4"
+  ],
+  "4.1": [
+   "4.1",
+   "4.3",
+   "4.6"
+  ],
+  "4.2": [
+   "4.2"
+  ],
+  "4.3": [
+   "4.4",
+   "4.5"
+  ],
+  "4.P": [
+   "4.6"
+  ],
+  "5.1": [
+   "5.2",
+   "5.3"
+  ],
+  "5.2": [
+   "5.4"
+  ],
+  "5.3": [
+   "5.5"
+  ],
+  "5.4": [
+   "5.6"
+  ],
+  "5.5": [
+   "5.1",
+   "5.7"
+  ],
+  "5.P": [
+   "5.1",
+   "5.7"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.3": [
+   "1.1"
+  ],
+  "1.4": [
+   "1.2"
+  ],
+  "1.5": [
+   "1.3"
+  ],
+  "1.6": [
+   "1.4"
+  ],
+  "1.7": [
+   "1.P"
+  ],
+  "1.8": [
+   "1.P"
+  ],
+  "2.1": [
+   "2.1"
+  ],
+  "2.3": [
+   "2.1"
+  ],
+  "2.4": [
+   "2.2",
+   "2.P"
+  ],
+  "2.7": [
+   "2.2",
+   "2.3"
+  ],
+  "2.5": [
+   "2.3"
+  ],
+  "2.6": [
+   "2.3"
+  ],
+  "2.2": [
+   "2.P"
+  ],
+  "3.3": [
+   "3.1",
+   "3.P"
+  ],
+  "3.1": [
+   "3.2"
+  ],
+  "3.2": [
+   "3.2",
+   "3.P"
+  ],
+  "3.4": [
+   "3.3",
+   "3.P"
+  ],
+  "3.5": [
+   "3.3"
+  ],
+  "3.6": [
+   "3.4"
+  ],
+  "4.1": [
+   "4.1"
+  ],
+  "4.3": [
+   "4.1"
+  ],
+  "4.6": [
+   "4.1",
+   "4.P"
+  ],
+  "4.2": [
+   "4.2"
+  ],
+  "4.4": [
+   "4.3"
+  ],
+  "4.5": [
+   "4.3"
+  ],
+  "5.2": [
+   "5.1"
+  ],
+  "5.3": [
+   "5.1"
+  ],
+  "5.4": [
+   "5.2"
+  ],
+  "5.5": [
+   "5.3"
+  ],
+  "5.6": [
+   "5.4"
+  ],
+  "5.1": [
+   "5.5",
+   "5.P"
+  ],
+  "5.7": [
+   "5.5",
+   "5.P"
+  ]
+ }
+}
