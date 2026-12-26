@@ -148,6 +148,9 @@ La **realimentación** es la más traicionera: si un modelo decide poner menos e
 
 Quitar la variable sensible (género, origen) **no basta**: otras variables pueden funcionar como **{{< g "proxy" "variables proxy" >}}**. El código postal puede revelar el origen o la renta; el nombre puede revelar el género; el horario de uso puede revelar si alguien cuida de niños pequeños.
 
+> [!TIP]
+> **Pregunta quién falta en los datos.** Si solo hay viajes de quien usa la app, el modelo no sabrá nada de quien no la tiene.
+
 {{< practicas "3.4" >}}
 
 ## 5. Medir la equidad
@@ -236,3 +239,6 @@ Un método en cinco pasos para analizar un dilema:
   answer: 1
   explain: "Existen resultados de imposibilidad: hay que priorizar y justificar la elección."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-etica-y-ley/ud03-juego/): quiz, parejas y caza de errores.

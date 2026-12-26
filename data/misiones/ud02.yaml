@@ -1,0 +1,48 @@
+quiz:
+- q: "«El banco estaba cerrado». ¿Qué problema tiene la palabra «banco»?"
+  o: ["Es ambigua: puede ser asiento o entidad", "Es muy larga", "No está en el diccionario", "Es un nombre propio"]
+  e: "El contexto decide el significado."
+  ref: "1-por-qué-el-lenguaje-es-difícil"
+- q: "¿Qué hace un tokenizador?"
+  o: ["Parte el texto en trozos", "Traduce", "Corrige faltas", "Resume"]
+  e: "Los modelos trabajan con tokens, no con palabras enteras."
+  ref: "3-preprocesar-el-texto"
+- q: "¿Qué pierde la bolsa de palabras?"
+  o: ["El orden", "Las palabras", "Los números", "El idioma"]
+  e: "«Perro muerde a niño» y «niño muerde a perro» quedan iguales."
+  ref: "4-convertir-texto-en-números"
+- q: "Los vectores de «bici» y «bicicleta» están cerca. ¿Qué técnica los ha creado?"
+  o: ["Embeddings", "TF-IDF", "Un contador", "Una hoja de cálculo"]
+  e: "Las palabras que se usan de forma parecida quedan cerca."
+  ref: "5-embeddings-números-con-significado"
+- q: "Un asistente inventa una norma municipal. ¿Cómo se llama?"
+  o: ["Alucinación", "Lematización", "Sobreajuste", "Tokenización"]
+  e: "Suena bien, pero no es cierto. Hay que comprobar las fuentes."
+  ref: "7-potencial-y-limitaciones"
+- q: "¿Qué tarea es decidir si un mensaje es una queja o una felicitación?"
+  o: ["Análisis de sentimiento", "Traducción", "Resumen", "Transcripción"]
+  e: "Es un caso de clasificación de texto."
+  ref: "2-tareas-y-aplicaciones"
+- q: "¿Por qué no siempre conviene quitar palabras como «no»?"
+  o: ["Cambian el sentido de la frase", "Son muy largas", "Son raras", "Siempre conviene"]
+  e: "«Funciona» y «no funciona» quedarían iguales."
+  ref: "3-preprocesar-el-texto"
+parejas:
+- ["Token", "Trozo de texto"]
+- ["Lema", "Forma de diccionario"]
+- ["Palabra vacía", "Muy frecuente y con poca información"]
+- ["TF-IDF", "Peso alto si es rara en el resto"]
+- ["Corpus", "Colección de textos"]
+- ["Entidad", "Persona, lugar o fecha en un texto"]
+caza:
+  titulo: "Clasificador de avisos con tres errores"
+  lineas:
+  - ["avisos = carga(\"avisos.csv\")"]
+  - ["textos = [a.texto.lower() for a in avisos]"]
+  - ["textos = [t.replace(\"no \", \"\") for t in textos]", "Quita la negación: «no frena» se convierte en «frena»."]
+  - ["vect = TfidfVectorizer()"]
+  - ["X = vect.fit_transform(textos)"]
+  - ["X_tr, X_te, y_tr, y_te = train_test_split(X, y, random_state=0)", "El vectorizador ya ha visto el test. Primero se divide y después se ajusta con entrenamiento."]
+  - ["modelo = LogisticRegression(max_iter=1000)"]
+  - ["modelo.fit(X_tr, y_tr)"]
+  - ["print(\"Acierto:\", modelo.score(X_tr, y_tr))", "Mide con lo que ya ha visto. Se usa X_te, y_te."]

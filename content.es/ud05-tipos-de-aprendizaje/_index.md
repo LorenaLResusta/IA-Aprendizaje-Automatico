@@ -13,5 +13,6 @@ Hay cuatro maneras de que una máquina aprenda: con las respuestas (supervisado)
 |---|---|
 | [Teoría](/ud05-tipos-de-aprendizaje/ud05-teoria/) | Fases de un proyecto, herramientas, supervisado (regresión y clasificación), no supervisado (agrupamiento y reducción), semisupervisado, por refuerzo (4 h) |
 | [Prácticas](/ud05-tipos-de-aprendizaje/ud05-practicas/) | Clasificación supervisada, agrupamiento, autoentrenamiento con pocas etiquetas, Q-learning, elegir técnica y tarea del proyecto (7 h) |
+| [Juego](/ud05-tipos-de-aprendizaje/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 11 horas (4 h de teoría y 7 h de prácticas).

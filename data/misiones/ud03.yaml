@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué nivel de riesgo tiene la puntuación social según el Reglamento europeo?"
+  o: ["Inaceptable: está prohibida", "Mínimo", "Limitado", "Alto, con permiso"]
+  e: "Es una de las prácticas prohibidas del artículo 5."
+  ref: "3-el-reglamento-europeo-de-inteligencia-artificial"
+- q: "¿Qué exige el principio de minimización?"
+  o: ["Usar solo los datos necesarios", "Usar pocos servidores", "Borrar todo cada día", "Comprimir"]
+  e: "Antes de añadir una columna, justifica para qué sirve."
+  ref: "2-privacidad-y-protección-de-datos"
+- q: "El modelo falla más en los barrios con pocos datos. ¿Qué sesgo es?"
+  o: ["De representación", "De confirmación", "De humor", "Ninguno"]
+  e: "Quien no está en los datos no existe para el modelo."
+  ref: "4-sesgos-de-dónde-vienen"
+- q: "¿Qué son datos personales?"
+  o: ["Los que identifican a una persona, directa o indirectamente", "Solo el DNI", "Solo las fotos", "Los de una empresa"]
+  e: "Una matrícula o un recorrido habitual también pueden serlo."
+  ref: "2-privacidad-y-protección-de-datos"
+- q: "¿Quién responde de una decisión tomada con ayuda de una IA?"
+  o: ["Las personas y la organización que la usan", "La máquina", "Nadie", "El fabricante del ordenador"]
+  e: "«Lo dijo el algoritmo» no es una excusa."
+  ref: "6-dilemas-éticos-y-cómo-decidir"
+- q: "¿Cómo compruebas si el modelo trata igual a dos grupos?"
+  o: ["Midiendo sus errores en cada grupo por separado", "Mirando el acierto total", "Preguntando al modelo", "No se puede"]
+  e: "Un buen acierto medio puede esconder un grupo perjudicado."
+  ref: "5-medir-la-equidad"
+- q: "¿Qué riesgo tienen las imágenes generadas muy realistas?"
+  o: ["Desinformación y suplantación", "Ocupan mucho", "Son lentas", "Ninguno"]
+  e: "El Reglamento obliga a identificar los contenidos ultrafalsos."
+  ref: "1-los-riesgos-de-la-ia"
+parejas:
+- ["Riesgo inaceptable", "Prohibido"]
+- ["Riesgo alto", "Permitido con obligaciones estrictas"]
+- ["Riesgo limitado", "Obligación de avisar"]
+- ["Variable proxy", "Sustituye a un dato sensible sin decirlo"]
+- ["Anonimizar", "Ya no se puede identificar a nadie"]
+- ["EIPD", "Evalúa el impacto en la privacidad"]
+caza:
+  titulo: "Ficha ética de un modelo con tres errores"
+  lineas:
+  - ["Modelo: descuentos personalizados de BiciTuria"]
+  - ["Finalidad: animar a usar la bici en horas tranquilas"]
+  - ["Datos: viajes, tipo de abono y barrio"]
+  - ["Se elimina la columna género y así no puede haber sesgo", "Otras columnas, como el barrio, pueden contener la misma información."]
+  - ["Se mide el porcentaje de descuentos por grupo"]
+  - ["Revisión humana si alguien reclama"]
+  - ["A las personas no se les dice que decide un sistema automático", "La transparencia es obligatoria. Hay que explicarlo de forma sencilla."]
+  - ["Los datos se guardan para siempre, por si acaso", "Hace falta un plazo de conservación."]
+  - ["Responsable: coordinación de datos"]

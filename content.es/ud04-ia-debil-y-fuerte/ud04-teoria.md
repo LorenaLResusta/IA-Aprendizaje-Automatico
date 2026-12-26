@@ -206,3 +206,6 @@ Para elegir, la pregunta clave es: **¿existe el conocimiento para escribir las 
   answer: 1
   explain: "La IA actual interpola bien y extrapola mal."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-ia-debil-y-fuerte/ud04-juego/): quiz, parejas y caza de errores.

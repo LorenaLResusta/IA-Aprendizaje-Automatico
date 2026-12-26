@@ -1,0 +1,46 @@
+quiz:
+- q: "Un termostato enciende la calefacción por debajo de 19 grados. ¿Aprende?"
+  o: ["No: sigue una regla fija", "Sí, siempre", "Solo en invierno", "Solo si está conectado a Internet"]
+  e: "Aprender es mejorar con los datos o la experiencia."
+  ref: "8-de-escribir-reglas-a-aprender-de-los-datos"
+- q: "¿Qué fue el «invierno de la IA»?"
+  o: ["Una época con menos dinero e interés tras promesas incumplidas", "Un modelo del clima", "Un ordenador", "Una película"]
+  e: "Hubo dos, tras expectativas exageradas."
+  ref: "2-una-historia-en-siete-etapas"
+- q: "¿Qué encuentra la búsqueda en anchura?"
+  o: ["El camino con menos pasos", "El más barato siempre", "Uno al azar", "Ninguno"]
+  e: "Si los pasos tienen costes distintos, usa coste uniforme o A*."
+  ref: "4-resolver-problemas-buscando"
+- q: "¿Qué dos partes tiene un sistema basado en reglas?"
+  o: ["Base de conocimiento y motor de inferencia", "Entrenamiento y test", "Capas y neuronas", "Cliente y servidor"]
+  e: "El motor aplica las reglas a los hechos."
+  ref: "5-sistemas-basados-en-reglas"
+- q: "«Hace bastante calor». ¿Qué técnica trabaja con ideas así?"
+  o: ["La lógica difusa", "SQL", "Una red de ordenadores", "El cifrado"]
+  e: "Permite que algo sea cierto en parte."
+  ref: "6-razonar-con-imprecisión-e-incertidumbre"
+- q: "¿Qué fórmula actualiza una creencia al ver un dato nuevo?"
+  o: ["El teorema de Bayes", "El de Pitágoras", "La ley de Ohm", "La de Moore"]
+  e: "Une lo que ya sabías con la nueva prueba."
+  ref: "6-razonar-con-imprecisión-e-incertidumbre"
+- q: "¿Cuándo es mejor escribir reglas que entrenar un modelo?"
+  o: ["Cuando son pocas, claras y estables", "Cuando hay millones de ejemplos", "Nunca", "Cuando nadie sabe explicarlas"]
+  e: "Son fáciles de revisar y de explicar."
+  ref: "8-de-escribir-reglas-a-aprender-de-los-datos"
+parejas:
+- ["Heurística", "Estimación que guía la búsqueda"]
+- ["Agente", "Percibe y actúa"]
+- ["Encadenamiento hacia delante", "De los hechos a la conclusión"]
+- ["Encadenamiento hacia atrás", "De la hipótesis a los hechos"]
+- ["RPA", "Robot que maneja programas"]
+- ["Turing", "Propuso el juego de imitación"]
+caza:
+  titulo: "Notas de clase sobre IA, con tres errores"
+  lineas:
+  - ["1. Toda la IA aprende de los datos.", "Los sistemas de reglas y la búsqueda también son IA y no aprenden."]
+  - ["2. A* suma lo recorrido y lo que falta según una estimación."]
+  - ["3. Si la heurística exagera la distancia, A* encuentra seguro el mejor camino.", "Es al revés: para garantizarlo no puede exagerar."]
+  - ["4. Un sistema experto puede explicar qué reglas ha usado."]
+  - ["5. En lógica difusa una estación puede ser «llena» en grado 0,7."]
+  - ["6. Eso significa que hay un 70 % de probabilidad de que esté llena.", "Grado y probabilidad no son lo mismo: mide cuánto encaja en «llena»."]
+  - ["7. RPA automatiza tareas repetitivas con reglas claras."]
