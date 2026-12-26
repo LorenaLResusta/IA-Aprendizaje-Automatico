@@ -13,5 +13,6 @@ Un modelo aprende de los datos, y los datos arrastran nuestras desigualdades. Es
 |---|---|
 | [Teoría](/ud03-etica-y-ley/ud03-teoria/) | Riesgos, privacidad y RGPD, Reglamento (UE) 2024/1689, tipos y fuentes de sesgo, métricas de equidad, marcos para decidir ante dilemas (4 h) |
 | [Prácticas](/ud03-etica-y-ley/ud03-practicas/) | Clasificar sistemas según el Reglamento de IA, evaluación de impacto, auditoría de sesgo, debate de dilemas y tarea del proyecto (5 h) |
+| [Juego](/ud03-etica-y-ley/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 9 horas (4 h de teoría y 5 h de prácticas).

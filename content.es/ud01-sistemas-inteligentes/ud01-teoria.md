@@ -317,6 +317,9 @@ flowchart LR
     end
 ```
 
+> [!TIP]
+> **¿Reglas o aprendizaje?** Intenta escribir la regla en una frase. Si puedes, prográmala. Si acabas diciendo «se nota al verlo», necesitas ejemplos.
+
 {{< practicas "1.8" >}}
 
 ## Autoevaluación
@@ -347,3 +350,6 @@ flowchart LR
   answer: 1
   explain: "Imitar clics y tecleos con pasos fijos es automatización. Sería IA si además interpretara el contenido, por ejemplo clasificando la avería."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-sistemas-inteligentes/ud01-juego/): quiz, parejas y caza de errores.

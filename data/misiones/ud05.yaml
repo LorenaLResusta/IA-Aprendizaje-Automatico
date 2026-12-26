@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué fase suele llevar más tiempo?"
+  o: ["Preparar los datos", "Elegir el nombre", "Entrenar", "Presentar"]
+  e: "Cuenta con ella al planificar."
+  ref: "1-las-fases-de-un-proyecto"
+- q: "Predecir si mañana lloverá, sí o no, es un problema de…"
+  o: ["clasificación", "regresión", "agrupamiento", "refuerzo"]
+  e: "Hay categorías. Con milímetros de lluvia sería regresión."
+  ref: "3-aprendizaje-supervisado"
+- q: "Un robot recibe puntos cuando lo hace bien. ¿Qué aprendizaje es?"
+  o: ["Por refuerzo", "Supervisado", "No supervisado", "Ninguno"]
+  e: "Aprende probando y recibiendo recompensas."
+  ref: "6-aprendizaje-por-refuerzo"
+- q: "¿Qué hace k-medias?"
+  o: ["Reparte los datos en k grupos", "Calcula k medias de notas", "Predice un número", "Etiqueta imágenes"]
+  e: "Tú eliges cuántos grupos."
+  ref: "4-aprendizaje-no-supervisado"
+- q: "¿Qué pasa si el modelo es demasiado simple?"
+  o: ["Subajuste: falla también en entrenamiento", "Sobreajuste", "Nada", "Memoriza"]
+  e: "Prueba con más características o un modelo más flexible."
+  ref: "3-aprendizaje-supervisado"
+- q: "Etiquetar es caro y tienes muchos datos sin etiqueta. ¿Qué te ayuda?"
+  o: ["El aprendizaje semisupervisado", "Borrar los datos", "El refuerzo", "Esperar"]
+  e: "Aprovecha unos pocos ejemplos etiquetados."
+  ref: "5-aprendizaje-semisupervisado"
+- q: "¿Qué pregunta te haces primero para elegir el tipo de aprendizaje?"
+  o: ["¿Tengo la respuesta correcta de cada ejemplo?", "¿Qué lenguaje uso?", "¿Cuánto cuesta la GPU?", "¿Qué hace la competencia?"]
+  e: "Si la tienes, empieza por supervisado."
+  ref: "7-elegir-el-tipo-de-aprendizaje"
+parejas:
+- ["CRISP-DM", "Fases de un proyecto de datos"]
+- ["scikit-learn", "Biblioteca de aprendizaje clásico"]
+- ["Regresión", "Predecir un número"]
+- ["Clasificación", "Predecir una categoría"]
+- ["Agrupamiento", "Encontrar grupos"]
+- ["Recompensa", "Guía el aprendizaje por refuerzo"]
+caza:
+  titulo: "Plan de un proyecto con tres errores"
+  lineas:
+  - ["Proyecto: predecir los viajes de mañana por estación"]
+  - ["1. Acordar con BiciTuria qué error es aceptable."]
+  - ["2. Reunir un año de viajes, calendario y tiempo."]
+  - ["3. Etiqueta: número de viajes de cada estación y día."]
+  - ["4. Tipo: clasificación, porque hay muchas estaciones.", "Se predice un número: es regresión."]
+  - ["5. Comparar con una línea base: los viajes de hace una semana."]
+  - ["6. Usar la lluvia real de mañana como entrada.", "Mañana aún no se conoce. Se usa la previsión. Es una fuga de datos."]
+  - ["7. Evaluar con las últimas semanas, que el modelo no ha visto."]
+  - ["8. Si no llega al objetivo, cambiar el test hasta que llegue.", "Eso es hacerse trampas. El test se usa una vez y no se retoca."]

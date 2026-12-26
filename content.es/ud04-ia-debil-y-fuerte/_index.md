@@ -13,5 +13,6 @@ weight: 40
 |---|---|
 | [Teoría](/ud04-ia-debil-y-fuerte/ud04-teoria/) | IA débil y fuerte, Turing y Searle, estado actual, IA → aprendizaje automático → aprendizaje profundo, ventajas e inconvenientes de cada enfoque (3 h) |
 | [Prácticas](/ud04-ia-debil-y-fuerte/ud04-practicas/) | Clasificar sistemas reales, conversación crítica con un asistente, clásico contra red neuronal y tarea del proyecto (5 h) |
+| [Juego](/ud04-ia-debil-y-fuerte/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 8 horas (3 h de teoría y 5 h de prácticas).

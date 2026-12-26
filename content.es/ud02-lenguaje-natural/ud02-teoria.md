@@ -203,6 +203,9 @@ flowchart LR
 
 La **temperatura** controla cuánto se arriesga al elegir: con temperatura baja casi siempre elige el token más probable (respuestas repetibles y sosas); con temperatura alta elige tokens menos probables (respuestas más variadas y más propensas a errores).
 
+> [!WARNING]
+> **Error típico:** creer algo porque está bien escrito. Un modelo de lenguaje puede inventar una ley con número y fecha. Busca siempre la fuente.
+
 {{< practicas "2.6" >}}
 
 ## 7. Potencial y limitaciones
@@ -260,3 +263,6 @@ La **temperatura** controla cuánto se arriesga al elegir: con temperatura baja 
   answer: 1
   explain: "Con miles de ejemplos y mucho volumen, un clasificador clásico es rápido, barato y fácil de evaluar. Es la línea base que hay que superar."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-lenguaje-natural/ud02-juego/): quiz, parejas y caza de errores.

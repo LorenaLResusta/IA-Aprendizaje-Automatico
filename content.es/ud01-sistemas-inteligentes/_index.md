@@ -13,5 +13,6 @@ weight: 10
 |---|---|
 | [Teoría](/ud01-sistemas-inteligentes/ud01-teoria/) | Definiciones, agentes, historia, campos de aplicación, búsqueda, reglas y motores de inferencia, lógica difusa, probabilidad y automatización (4 h) |
 | [Prácticas](/ud01-sistemas-inteligentes/ud01-practicas/) | Mapa de aplicaciones, búsqueda de rutas, sistema experto de averías, controlador difuso de reequilibrado y tarea del proyecto (6 h) |
+| [Juego](/ud01-sistemas-inteligentes/ud01-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 10 horas (4 h de teoría y 6 h de prácticas).

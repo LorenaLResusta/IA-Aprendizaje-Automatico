@@ -109,6 +109,9 @@ Algoritmos más usados:
 
 El gran enemigo del aprendizaje supervisado es el **{{< g "sobreajuste" "sobreajuste" >}}**: un modelo que memoriza los datos de entrenamiento, incluido su ruido, y falla con datos nuevos. Se detecta porque el error en entrenamiento es muy bajo y en test, mucho más alto. Se combate con más datos, modelos más simples o regularización, y siempre evaluando con datos que el modelo no ha visto.
 
+> [!TIP]
+> **Guarda el examen en un cajón.** Los datos de prueba son el examen final. Si el modelo lo ha visto antes, la nota no vale.
+
 {{< practicas "5.3" >}}
 
 ## 4. Aprendizaje no supervisado
@@ -264,3 +267,6 @@ flowchart TD
   answer: 1
   explain: "Explorar permite descubrir acciones mejores; explotar aprovecha lo aprendido."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-tipos-de-aprendizaje/ud05-juego/): quiz, parejas y caza de errores.

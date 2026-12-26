@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué tipo de IA existe hoy?"
+  o: ["IA débil o estrecha", "IA fuerte", "IA consciente", "Superinteligencia"]
+  e: "Los grandes modelos hacen muchas tareas, pero siguen siendo IA débil."
+  ref: "1-ia-débil-e-ia-fuerte"
+- q: "¿Qué evalúa la prueba de Turing?"
+  o: ["Si una máquina puede pasar por una persona al conversar", "Su velocidad", "Su memoria", "Su precio"]
+  e: "No demuestra que entienda lo que dice."
+  ref: "2-puede-pensar-una-máquina"
+- q: "¿Qué relación hay entre IA y aprendizaje automático?"
+  o: ["El aprendizaje automático es una parte de la IA", "Son lo mismo", "La IA es una parte del aprendizaje", "No tienen relación"]
+  e: "Y el aprendizaje profundo es una parte del automático."
+  ref: "4-el-aprendizaje-automático-dentro-de-la-ia"
+- q: "¿Qué hace la persona en el aprendizaje clásico que la red profunda hace sola?"
+  o: ["Diseñar las características", "Pulsar un botón", "Etiquetar", "Medir"]
+  e: "Por eso la red profunda necesita más datos."
+  ref: "5-aprendizaje-automático-clásico-y-aprendizaje-profundo"
+- q: "Predices si alguien devolverá un préstamo. ¿Qué exigencia es clave?"
+  o: ["Poder explicar la decisión", "Que sea una red enorme", "Que use imágenes", "Que sea rápida"]
+  e: "Un modelo sencillo y explicable puede ser mejor elección."
+  ref: "6-ámbitos-de-aplicación-ventajas-e-inconvenientes"
+- q: "¿Qué tarea resuelve hoy muy bien la IA?"
+  o: ["Reconocer objetos en imágenes", "Comprender el mundo como una persona", "Tener intención propia", "Decidir qué es justo"]
+  e: "Lo estrecho y bien definido se le da muy bien."
+  ref: "3-qué-puede-hacer-hoy-la-ia"
+- q: "¿Qué necesitas para usar aprendizaje profundo desde cero?"
+  o: ["Muchos datos y capacidad de cálculo", "Un portátil viejo y 50 ejemplos", "Solo suerte", "Una licencia"]
+  e: "Con pocos datos, parte de un modelo ya entrenado."
+  ref: "5-aprendizaje-automático-clásico-y-aprendizaje-profundo"
+parejas:
+- ["Experiencia (E)", "Los datos de los que aprende"]
+- ["Tarea (T)", "Lo que debe hacer"]
+- ["Rendimiento (P)", "Cómo se mide"]
+- ["Característica", "Dato de entrada útil"]
+- ["Generalizar", "Acertar con datos nuevos"]
+- ["GPU", "Acelera el cálculo de las redes"]
+caza:
+  titulo: "Presentación para la dirección con tres errores"
+  lineas:
+  - ["1. Usaremos IA para prever la demanda de cada estación."]
+  - ["2. Tarea: predecir los viajes de la hora siguiente."]
+  - ["3. Rendimiento: error medio en viajes."]
+  - ["4. El sistema entiende por qué la gente usa la bici.", "Encuentra patrones, no comprende motivos."]
+  - ["5. Datos: viajes, calendario y tiempo del último año."]
+  - ["6. Usaremos una red profunda porque es lo más moderno.", "Con datos en tabla suelen bastar modelos más simples. Se compara y se elige."]
+  - ["7. Una persona del equipo revisará los casos raros."]
+  - ["8. Una vez entrenado, el modelo sirve para siempre.", "Las costumbres cambian. Hay que vigilarlo y volver a entrenarlo."]
