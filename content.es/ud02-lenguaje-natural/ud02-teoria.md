@@ -108,6 +108,8 @@ for ent in doc.ents:
 
 El {{< g "ner" "reconocimiento de entidades" >}} es especialmente útil para **anonimizar**: localizar nombres, teléfonos o direcciones en los avisos antes de guardarlos o de enviarlos a un servicio externo.
 
+{{< ilustra id="ud02-preprocesar" alt="Un texto se limpia en cuatro pasos. Se parte de Las bicis NO funcionan, exclamación. Se pasa a minúsculas y sin signos, se parte en palabras, se quitan las vacías y se reduce cada una a su raíz: bici, no, funcionar." pie="Cuidado con quitar «no»: cambia el sentido de la frase." >}}
+
 {{< practicas "2.3" >}}
 
 ## 4. Convertir texto en números
@@ -178,6 +180,8 @@ La idea viene de una frase del lingüista J. R. Firth (1957): *«conocerás una 
 | Interpretación | cada posición es una palabra | las posiciones no tienen significado aislado |
 
 Los *embeddings* de **frases** permiten la **búsqueda semántica**: convertir la pregunta «¿dónde dejo la bici si la estación está llena?» y todas las preguntas frecuentes en vectores, y devolver la más cercana aunque no comparta palabras.
+
+{{< ilustra id="ud02-embeddings" alt="Cada palabra es un punto. Bici, patinete y tranvía quedan juntas, lluvia y viento forman otro grupo y pan está lejos. Palabras de significado parecido caen cerca." pie="Lo que se parece cae cerca." >}}
 
 {{< practicas "2.5" >}}
 

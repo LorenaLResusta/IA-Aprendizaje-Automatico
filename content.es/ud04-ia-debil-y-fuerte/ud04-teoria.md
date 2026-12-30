@@ -163,6 +163,8 @@ El **{{< g "dl" "aprendizaje profundo" >}}** es la parte del aprendizaje automá
 
 Una forma intermedia muy usada hoy es el **aprendizaje por transferencia**: tomar una red profunda ya entrenada por otros con millones de ejemplos (por ejemplo, para reconocer objetos) y reentrenar solo sus últimas capas con unos pocos cientos de fotos propias (bicis con la rueda pinchada). Lo harás en el módulo de [Explotación de servicios](https://lorenalresusta.github.io/Analitica-Datos/).
 
+{{< ilustra id="ud04-clasico-profundo" alt="En el aprendizaje clásico una persona elige qué medir, por ejemplo el número de ruedas, y el algoritmo decide con eso. En el profundo la red recibe la imagen entera y aprende sola qué mirar." pie="La diferencia: quién decide en qué fijarse." >}}
+
 {{< practicas "4.5" >}}
 
 ## 6. Ámbitos de aplicación, ventajas e inconvenientes

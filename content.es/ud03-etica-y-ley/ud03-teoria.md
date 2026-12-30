@@ -120,6 +120,8 @@ Además, los **modelos de IA de uso general** (los grandes modelos de lenguaje y
 
 Las sanciones pueden llegar a **35 millones de euros o el 7 % de la facturación mundial** para las prácticas prohibidas.
 
+{{< ilustra id="ud03-piramide" alt="Los cuatro niveles del Reglamento europeo. Arriba, riesgo inaceptable, prohibido. Riesgo alto, con requisitos estrictos. Transparencia, hay que avisar de que es una IA. Y riesgo mínimo, sin obligaciones nuevas." pie="Cuanto más daño puede hacer, más obligaciones." >}}
+
 {{< practicas "3.3" >}}
 
 ## 4. Sesgos: de dónde vienen
@@ -181,6 +183,8 @@ tpr = df[df.real == 1].groupby("grupo")["decision"].mean()    # igualdad de opor
 > Las métricas de equidad **no se pueden cumplir todas a la vez** salvo en casos triviales: está demostrado matemáticamente. Elegir cuál priorizar es una **decisión ética**, no técnica, y hay que documentarla y justificarla.
 
 Para **reducir** un sesgo hay técnicas en las tres fases: **antes** (recoger datos más representativos, reponderar), **durante** (entrenar con restricciones de equidad) y **después** (ajustar umbrales por grupo, revisión humana de los casos dudosos). La {{< g "explicabilidad" "explicabilidad" >}} ayuda a encontrar las variables que causan el sesgo.
+
+{{< ilustra id="ud03-equidad" alt="Dos barrios piden una ayuda y el modelo aprueba a 60 de cada 100 en el barrio A y a 30 de cada 100 en el B. La diferencia es de 30 puntos y la proporción, 0,5, no llega al 0,8 que se suele pedir." pie="30 entre 60 da 0,5: por debajo de 0,8 hay que investigar." >}}
 
 {{< practicas "3.5" >}}
 

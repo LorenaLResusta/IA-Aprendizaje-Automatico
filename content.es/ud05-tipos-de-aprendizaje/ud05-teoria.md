@@ -109,6 +109,8 @@ Algoritmos más usados:
 
 El gran enemigo del aprendizaje supervisado es el **{{< g "sobreajuste" "sobreajuste" >}}**: un modelo que memoriza los datos de entrenamiento, incluido su ruido, y falla con datos nuevos. Se detecta porque el error en entrenamiento es muy bajo y en test, mucho más alto. Se combate con más datos, modelos más simples o regularización, y siempre evaluando con datos que el modelo no ha visto.
 
+{{< ilustra id="ud05-clasificar-predecir" alt="Regresión: predecir un número, la recta que pasa entre los puntos. Clasificación: predecir una clase, la línea que separa dos grupos." pie="¿La respuesta es un número o una categoría?" >}}
+
 > [!TIP]
 > **Guarda el examen en un cajón.** Los datos de prueba son el examen final. Si el modelo lo ha visto antes, la nota no vale.
 
@@ -160,6 +162,8 @@ pasos:
 
 Lo difícil del no supervisado es **evaluar**: no hay una respuesta correcta con la que comparar. Se usan medidas internas (como el coeficiente de silueta, que mide si cada punto está más cerca de su grupo que de los demás) y, sobre todo, el criterio de alguien que conozca el problema: ¿tienen sentido los grupos?, ¿sirven para algo?
 
+{{< ilustra id="ud05-grupos" alt="Los mismos puntos antes y después. Antes no llevan etiqueta. Después el algoritmo ha encontrado tres grupos, pero el nombre de cada grupo lo pone una persona." pie="El algoritmo hace los grupos; el nombre lo pone una persona." >}}
+
 {{< practicas "5.4" >}}
 
 ## 5. Aprendizaje semisupervisado
@@ -182,6 +186,8 @@ modelo.fit(X, y)
 Funciona bien cuando los datos sin etiquetar siguen la misma distribución que los etiquetados y los grupos están bien separados. Si el modelo inicial se equivoca con confianza, el error se **refuerza** a sí mismo: hay que vigilarlo.
 
 Hoy es muy común una variante: el **aprendizaje autosupervisado**, en el que la propia estructura de los datos genera las etiquetas (tapar una palabra y predecirla, tapar un trozo de imagen y reconstruirlo). Así se entrenan los grandes modelos de lenguaje antes de ajustarlos con pocos ejemplos etiquetados.
+
+{{< ilustra id="ud05-semi" alt="Aprendizaje semisupervisado. Con pocas etiquetas, dos puntos, y muchos puntos sin ellas, la etiqueta se extiende a los vecinos de cada grupo." pie="Pocas etiquetas y muchos datos sin ellas: la etiqueta se contagia a los vecinos." >}}
 
 {{< practicas "5.5" >}}
 

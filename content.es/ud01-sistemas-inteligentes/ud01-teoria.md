@@ -227,6 +227,8 @@ inferir({"frena_poco", "lluvia_reciente"})
 
 **Ventajas**: son transparentes (cada conclusión se explica con la cadena de reglas disparadas), no necesitan datos de entrenamiento y son fáciles de auditar. **Inconvenientes**: alguien tiene que escribir y mantener las reglas, se contradicen al crecer, no aprenden y fallan en cuanto el caso se sale de lo previsto. Por eso hoy se usan sobre todo donde la **explicación** es obligatoria (normativa, banca, sanidad) o como **barandilla** alrededor de un modelo que aprende.
 
+{{< ilustra id="ud01-reglas" alt="Un sistema basado en reglas tiene tres piezas: los hechos, lo que se sabe del caso; las reglas, del tipo si pasa esto entonces aquello; y el motor, que aplica las reglas a los hechos y saca conclusiones." pie="El motor junta lo que se sabe con las reglas y saca una conclusión." >}}
+
 > [!NOTE]
 > Los sistemas basados en reglas no han desaparecido: las reglas de un cortafuegos, las validaciones de un formulario o las políticas de un antivirus son sistemas de reglas. Lo que cambió es que ya no se espera que sean *inteligentes* por sí solos.
 
@@ -256,6 +258,8 @@ Una estación al 70 % es «media» en grado 0,5 y «llena» en grado 0,5 a la ve
 
 Los controladores difusos están en lavadoras, cámaras, frenos ABS o metros automáticos: funcionan bien con pocas reglas escritas con el lenguaje del experto y responden de forma suave, sin saltos bruscos.
 
+{{< ilustra id="ud01-difusa" alt="Tres conjuntos difusos de temperatura: frío, templado y calor, con bordes en pendiente. A 23 grados se es templado en 0,7 y calor en 0,3 a la vez." pie="A 23 grados es bastante templado y un poco caluroso a la vez." >}}
+
 ### Probabilidad y teorema de Bayes
 
 Cuando lo que falta es **información**, se razona con probabilidades. El **{{< g "bayes" "teorema de Bayes" >}}** dice cómo actualizar lo que creemos al ver una evidencia:
@@ -277,6 +281,8 @@ Ver la palabra «chirría» sube la probabilidad de que sea de frenos del 20 % a
 | Trata | vaguedad: el concepto no tiene borde claro | incertidumbre: no sabemos qué pasará o qué pasó |
 | Pregunta | ¿en qué grado está llena? | ¿qué probabilidad hay de que se llene? |
 | Ejemplo | «hace bastante calor» | «70 % de probabilidad de lluvia» |
+
+{{< ilustra id="ud01-bayes" alt="De mil correos, 200 son spam. De esos, 160 llevan la palabra premio. De los 800 normales la llevan 40. Hay 200 con la palabra y 160 son spam: el 80 por ciento." pie="De los 200 correos con «premio», 160 son spam: el 80 %." >}}
 
 {{< practicas "1.6" >}}
 
